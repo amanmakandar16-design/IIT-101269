@@ -1,0 +1,21 @@
+ProductID,ProductName,Category,Price,Quantity
+1,Laptop,Electronics,55000,10
+2,Mouse,Electronics,400,25
+3,Chair,Furniture,2500,15
+4,Keyboard,Electronics,800,20
+5,Table,Furniture,4500,5
+6,Monitor,Electronics,12000,8
+7,Printer,Electronics,8500,6
+8,Notebook,Stationery,60,100
+9,Pen,Stationery,15,200
+10,Office Desk,Furniture,7500,7
+11,Headphones,Electronics,1800,12
+12,USB Drive,Electronics,650,30
+13,Water Bottle,Accessories,350,40
+14,Backpack,Accessories,1200,18
+15,Bookshelf,Furniture,6200,4
+16,Webcam,Electronics,2200,9
+17,Marker,Stationery,35,150
+18,Stapler,Stationery,120,50
+19,Smartphone,Electronics,25000,11
+20,Filing Cabinet,Furniture,5800,3
