@@ -1,0 +1,14 @@
+{
+  "accounts": {
+    "1001": {
+      "type": "checking",
+      "balance": "1250.00",
+      "transactions": []
+    },
+    "2002": {
+      "type": "savings",
+      "balance": "5000.00",
+      "transactions": []
+    }
+  }
+}

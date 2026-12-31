@@ -1,0 +1,35 @@
+{
+  "books": [
+    {
+      "book_id": "B001",
+      "title": "The Hobbit",
+      "author": "J. R. R. Tolkien",
+      "total_copies": 2
+    },
+    {
+      "book_id": "B002",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "total_copies": 1
+    },
+    {
+      "book_id": "B003",
+      "title": "1984",
+      "author": "George Orwell",
+      "total_copies": 2
+    },
+    {
+      "book_id": "B004",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "total_copies": 1
+    },
+    {
+      "book_id": "B005",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "total_copies": 1
+    }
+  ],
+  "loans": []
+}

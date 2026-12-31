@@ -1,0 +1,8 @@
+﻿streamlit>=1.32,<2
+sentence-transformers>=2.6,<6
+langchain>=1,<2
+langchain-openai>=0.1,<2
+langchain-google-genai>=4,<5
+numpy>=1.24,<3
+langchain-docling>=1,<3
+chromadb>=0.5,<2
